@@ -5,6 +5,7 @@ The core idea of an IED from RID is that it is part of a network of from two to 
 ### The Network:
 
 A network usually consist of, a [trigger](https://github.com/Walthzer/RID/wiki/Network-Triggers) and an [IED](https://github.com/Walthzer/RID/wiki/IED). Connected together by a [network link](https://github.com/Walthzer/RID/wiki/Network-Links), but there may by many triggers and/or IEDs in one network.
+
 ![Basic rid network](https://github.com/Walthzer/RID/blob/master/extras/assets/documentation/Basic_network.png)
 
 In order to defuse this setup one could:
