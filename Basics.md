@@ -1,5 +1,3 @@
-## Basics:
-
 The core idea of an IED from RID is that it is part of a network of from two to a great amount of nodes. Thus defusal goes beyond just the IED itself.
 
 ### The Network:
