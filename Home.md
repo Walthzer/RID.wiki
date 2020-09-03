@@ -1,3 +1,5 @@
+![](https://github.com/Walthzer/RID/blob/master/extras/assets/logo/white/RID_LOGO.png)
+
 ### For EOD technicians:
 
 ### For Zeuses:
