@@ -1,7 +1,7 @@
 ![](https://github.com/Walthzer/RID/blob/master/extras/assets/logo/white/RID_LOGO.png)
 
 ## For EOD technicians:
-* [Basics](https://github.com/Walthzer/RID/wiki/Network-Links)
+* [Basics](https://github.com/Walthzer/RID/wiki/Basics)
 * [Minedetector](https://github.com/Walthzer/RID/wiki/Minedetector)
 * [Triggers](https://github.com/Walthzer/RID/wiki/Network-Triggers)
 ## For Zeuses:
