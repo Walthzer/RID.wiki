@@ -3,7 +3,7 @@
 ## For EOD technicians:
 * [Basics](https://github.com/Walthzer/RID/wiki/Basics)
 * [Minedetector](https://github.com/Walthzer/RID/wiki/Minedetector)
-* [Triggers](https://github.com/Walthzer/RID/wiki/Network-Triggers)
+* [Triggers](https://github.com/Walthzer/RID/wiki/Triggers)
 * [IED](https://github.com/Walthzer/RID/wiki/IED)
 ## For Zeuses:
 * [Modules](https://github.com/Walthzer/RID/wiki/Zeus-Modules)
