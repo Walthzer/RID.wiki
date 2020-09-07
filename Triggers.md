@@ -7,6 +7,8 @@
 # Tripwire
 ![](https://github.com/Walthzer/RID/blob/master/extras/assets/documentation/Triggers_tripwire.png)
 
+A tripwire is an extremely simple trigger. Its nothing more than a string of wire, attached on both ends to some object. In RID this is implemented by creating a set amount of 1 meter long segments between the two objects.
+
 ### Tools required for defusal: 
 None
 
