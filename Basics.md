@@ -15,7 +15,7 @@ In order to defuse this setup one could:
 As most triggers are quickly identified using visual clues, its is usually the first opportunity to eliminate an IED threat, as an IED with no trigger can't go off. Look at the page explaining all [triggers](https://github.com/Walthzer/RID/wiki/Triggers) to see which ones can be interacted with and how.
 
 ## Interacting with an IED.
-The second most obvious clue indicating an IED threat is the IED itself. RID provides a realistic mechanism of Circuit board analysis when interacting with an IED. This mini game can be quite complex at times but sometimes required to fully eliminated an IED threat. Check out the page on [IEDs](https://github.com/Walthzer/RID/wiki/IED) to understand why.
+The second most obvious clue indicating an IED threat is the IED itself. RID provides a realistic mechanism of Circuit board analysis when interacting with an IED. This mini game can be quite complex at times but is sometimes required to fully eliminated an IED threat. Check out the page on [IEDs](https://github.com/Walthzer/RID/wiki/IED) to understand why.
 
 ## Cutting network links
 The final way of interacting with the an IED network is by searching for and cutting the buried network cables. Check out the page on the [minedetector](https://github.com/Walthzer/RID/wiki/Minedetector) to find out how to detect said cables.
